@@ -22,7 +22,6 @@ An interactive Power BI dashboard analyzing sales performance across multiple ch
 
 ## 🛠️ Tools Used
 - Power BI Desktop
-- DAX (Data Analysis Expressions)
 - Power Query
 
 ## 🔗 Connect
